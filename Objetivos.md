@@ -1,1 +1,1 @@
-El objetivo del juego es intentar salir de cada sala/habitación dada hasta llegar a la puerta final, además podrás encontrar pistas si exploras toda la casa y estas atascado.
+El objetivo del juego es intentar salir de cada sala/habitación dada hasta llegar a la puerta final, además podrás encontrar pistas si exploras toda la casa , por si estas atascado.
