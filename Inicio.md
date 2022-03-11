@@ -1,1 +1,1 @@
-Welcome to the Fuera wiki!
+# Bienvenido a la Beta de The Lost Escape Room (TLER).
