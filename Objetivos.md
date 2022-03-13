@@ -1,3 +1,4 @@
+# Historia
 Todo esto comienza el siguiente día de la gran fiesta de cumpleaños que te prepararon tus amigos , te despiertas muy agotado y con la vista muy cansada.
 Parece ser que has dormido en el suelo y te duele mucho el cuerpo, y además notas que hay muy poca iluminación en la habitación y parece ser no tu casa.
 
