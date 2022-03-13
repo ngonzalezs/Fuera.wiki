@@ -3,7 +3,7 @@
 
 # Controles 
 
-W,A,S,D -> para moverse.
-Click derecho o G -> para agarrar algunos objetos.
-Space -> para saltar / planear (Si lo mantienes puedes llegar a volar).
+* W,A,S,D -> para moverse.
+* Click derecho o G -> para agarrar algunos objetos.
+* Space -> para saltar / planear (Si lo mantienes puedes volar).
 
