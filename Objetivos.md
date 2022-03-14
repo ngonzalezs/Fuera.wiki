@@ -5,4 +5,4 @@ Parece ser que has dormido en el suelo y te duele mucho el cuerpo, además de es
 
 El chico tendrá que averiguar como salir de esa extraña casa donde todo parece ser muy antiguo y con muebles demasiado grandes. A lo largo del camino, para llegar a la puerta que le dará la salida se encontrara con varios puzles, por lo que necesitara explorar toda la casa para poder salir de cada sala y además pistas que necesitaras para poder avanzar. 
 
-La partida terminará cuando consigas llegar a la sala final donde habrá una puerta con las palabras EXIT que indicarán la salida y dónde encontraras la verdad.
+La partida terminará cuando consigas llegar a la sala final donde habrá una puerta con las palabra EXIT que indicarán la salida y dónde encontraras la verdad.
